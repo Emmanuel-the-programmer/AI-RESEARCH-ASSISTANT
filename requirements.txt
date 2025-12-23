@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-groq
+langchain_tavily
+langchain-community
+tavily-python
+python-dotenv
+python-docx
+numexpr
